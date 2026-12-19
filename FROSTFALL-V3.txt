@@ -1,0 +1,1 @@
+Frostfall Ridge v3: collision world now uses the rendered park instead of fallback solids; physical trunks cause bails when a rider makes contact. Terrain, skiing controls, and other parks remain unchanged. Deploy the entire repository, including .nojekyll.
