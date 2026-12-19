@@ -1,0 +1,3 @@
+Frostfall Ridge v2 – original forest cliff course.
+The course has a dedicated asymmetric ridge and valley backdrop, winding piste, spruce forest and 40-degree final ramp. Solo only.
+Deploy all files including .nojekyll and both JavaScript directories. New bundle names prevent stale engine assets from being reused.
