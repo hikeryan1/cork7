@@ -1,1 +1,1 @@
-TIND: original 730m ski course, narrow winding pine trail, several rolling descents, final 40m wide halfpipe with 12m walls, tree collisions, solo-only. Frostfall Ridge and previous maps preserved. Upload entire repository including .nojekyll.
+TIND v2: original 730m forest course, three physical kickers, 52m-wide halfpipe with 20m walls. Pipe walls support carving and lip launch; tree collisions remain active. Frostfall Ridge and previous maps preserved. Upload entire repository including .nojekyll.
