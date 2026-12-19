@@ -1,0 +1,22 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Serve Cork7",
+            "type": "shell",
+            "command": "python3 .vscode/serve.py",
+            "isBackground": true,
+            "problemMatcher": {
+                "owner": "cork7-server",
+                "pattern": {
+                    "regexp": "^$"
+                },
+                "background": {
+                    "activeOnStart": true,
+                    "beginsPattern": "^Starting Cork7 server$",
+                    "endsPattern": "^Serving HTTP on"
+                }
+            }
+        }
+    ]
+}
