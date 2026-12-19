@@ -1,1 +1,1 @@
-TIND v2: original 730m forest course, three physical kickers, 52m-wide halfpipe with 20m walls. Pipe walls support carving and lip launch; tree collisions remain active. Frostfall Ridge and previous maps preserved. Upload entire repository including .nojekyll.
+TIND v3: 1650m total length. The first 1000m are an original winding forest course. All trees end before 1000m, then three open-area ramps at 1055,1175,1300m, then a 52m wide 20m wall halfpipe. Finish at 1630m. Other parks preserved. Deploy entire repository.
