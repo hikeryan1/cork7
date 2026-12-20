@@ -1,0 +1,4 @@
+Tind and Frostfall update:
+Tind: increased the forest descent grades, retaining the winding trail, jumps, rail hills and superpipe. The halfpipe now descends more steeply along its length.
+Frostfall: lengthened the course to 950m, reduced launch lip angle to 35 degrees, limited the kicker's launch speed to 42m/s, widened the clear landing corridor, added a more gradual landing transition and extended the runout. Existing crash physics remain active.
+Upload the contents to the root of your existing GitHub Pages repository and allow the deployment to finish.
