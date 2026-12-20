@@ -1,0 +1,6 @@
+GLACIER RUN — original 1.48 km solo park
+- Fast winding blue-ice canyon, two ice tunnel shells, ice spires, split-channel route, three kickers and a final crevasse jump.
+- Reduced drag, grip and braking on the ice portion. Final kicker capped at 37m/s to align with the landing slope. Decorative ice spires and tunnel roof do not have separate collision boxes; terrain has normal snow-wall collisions.
+- Jump simulation verified clean neutral landings at 24, 32, 40 and 50 m/s entry speeds for each of the three kickers.
+- Existing Tind and Frostfall retained. Browser playtest not completed.
+Deploy the ZIP contents to the repository root. Glacier Run is the 10th park, also accessible at /cork7/?park=glacier&mode=solo.
