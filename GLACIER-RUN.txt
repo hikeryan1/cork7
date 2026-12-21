@@ -1,6 +1,6 @@
-GLACIER RUN V2 — 1.48 km solo park.
-Steeper plunges, higher jagged canyon walls, five kickers, crystal slalom, split channel and two solid ice tunnels.
-92 solid, terrain-anchored ice spires. Mesh base vertices follow actual terrain. Tapered collision volumes; roof panel colliders leave tunnel passages open. Impact triggers ICE COLLISION. Direction signs remain decorative.
-Tested actual generated meshes and colliders: zero above-ground spike base vertices, clear tunnel center and solid roof at six sample points, a collision-triggered crash, and clean neutral landings at all five jumps at 24, 32, 40 and 50 m/s starting speeds with generated obstacle colliders.
-Existing parks retained. Full browser gameplay not tested.
-Deploy the contents to the repository root.
+GLACIER RUN V3 — 1.72 km solo park.
+Removed all free-floating custom Glacier direction sign rectangles (zone names remain in HUD).
+One continuous 470 m long, 44 m wide symmetric ice arch tunnel, with winding centerline and slalom spires. Extra switchbacks before and within tunnel. 329 grounded solid ice spires, batched into nine meshes for efficient rendering. Roof collision panels and tapered spike hitboxes retained.
+Tested generated geometry: zero above-ground base vertices, clear tunnel center and solid roof at all 93 sampled locations. All five jumps landed cleanly during neutral physics tests at 24, 32, 40 and 50 m/s entry speeds, using actual generated obstacle colliders.
+Existing parks retained. Browser visual playtest not completed; floating signs were removed as the likely cause of reported black rectangles.
+Deploy the ZIP contents to repository root.
