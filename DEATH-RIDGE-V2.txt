@@ -1,0 +1,4 @@
+DEATH RIDGE V2 — widened trail, alpine scenery
+Course remains 4.95 km with nine 42–150m gaps. Ordinary ridge width 16–24m, up to 36m around jumps. Kickers widened to 24m. Natural asymmetrical mountainsides with exposed slate strata and snow-covered ridge tops; layered neighboring mountain ranges, valley spruce forests, snow and rocks. Rock and fall collision retained.
+27/27 jump tests passed at 38/50/65 m/s entry speeds, side and missed jump respawn tests passed. Headless Chromium executable unavailable; rendering on actual PC/iPad remains to be confirmed.
+Extract ZIP contents to repository root; preserve .nojekyll.
