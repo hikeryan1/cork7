@@ -1,0 +1,4 @@
+DEATH RIDGE V3 — six distinct zones. 4.95 km, four peak jumps (86,100,112,150m).
+Summit descent: forest corridor and side jumps. Razorback: narrower banked turns. Avalanche canyon: wider winding terrain with boulder islands and optional lines around them. Sky crossing: three major gaps and curved links. Frozen labyrinth: two curved ice arches (120m and 200m) with collision panels and ice obstacles. Final plunge: steep descent and larger final kicker.
+All four gaps at 38/50/65 m/s successfully landed (12/12); side fall and missed final restart passed; sampled terrain finite; 1440 roof collision boxes tested for center clearance (zero hits). Actual browser visuals and player traversal not verified. Optional alternate lines around obstacles, not a separate shortcut level.
+Extract entire archive to the root of the repository, keeping .nojekyll.
