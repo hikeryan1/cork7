@@ -1,0 +1,4 @@
+DEATH RIDGE V1 — original custom solo course
+4.95 km; 9 gaps from 42m to 150m; exposed 5–8m ridge trails, wider jump approaches and landing areas; steep terrain and solid rock obstacles. Maximum speed 252 km/h, capped launch speeds for landing safety. A miss or a fall triggers a short fall and restart at z=27.
+Automated simulation: nine jumps at 38, 50 and 65 m/s approach speed landed successfully, 27/27; side fall and missed final gap restart confirmed. Browser rendering and iPad performance not verified. Other parks retained from Glacier Run V5.
+Extract all ZIP contents into the GitHub repository root; preserve .nojekyll.
